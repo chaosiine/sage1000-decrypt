@@ -23,7 +23,7 @@ Examples:
 Requires: pycryptodome (pip install pycryptodome)
 Optional: pefile (pip install pefile) — only needed for --dll key extraction
 
-Reference: https://calif.io/research/sage1000-hardcoded-keys
+Reference: https://chaosine.com
 """
 
 import argparse
@@ -242,7 +242,7 @@ def extract_keys_from_dll(filepath: str) -> list[dict]:
 def main():
     parser = argparse.ArgumentParser(
         description="Sage Ligne 1000 Password Decryptor",
-        epilog="Reference: https://calif.io/research/sage1000-hardcoded-keys",
+        epilog="Reference: https://chaosine.com",
     )
     parser.add_argument(
         "hex_blob", nargs="?",

@@ -24,9 +24,9 @@ the tool tries all key pairs and all DES modes automatically, checks for valid U
 
 started from string xrefs to "Master password" in the disassembler, followed the data flow to the crypto dispatcher. spent a while on the wrong code path (CFB8 + key pair 1 + CoreScramble -- thats the user password path, not the master password one). the breakthrough was switching to CBC mode with pair 2 and checking for UTF-16LE patterns in the output instead of ASCII
 
-the DLL ships the decryption key right next to the ciphertext. thats the whole vuln
+end result: offline SA password recovery, sysadmin on the production SQL server
 
-full writeup with the RE walkthrough at [calif.io/research/sage1000-hardcoded-keys](https://calif.io/research/sage1000-hardcoded-keys)
+full writeup coming on [chaosine.com](https://chaosine.com)
 
 ## usage
 
